@@ -1,6 +1,10 @@
 # Gallery
 
+To be written
+
 ## Motivation
+
+To be written
 
 ## Boilerplate
 ```jsx
